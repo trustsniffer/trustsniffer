@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Us:
 Trust Sniffer is an enterprise-grade security platform that instantly exposes digital fraud through automated Website Analysis and deep Wallet Analysis.<br><br>We empower organizations to proactively detect cyber threats and trace malicious money flows using advanced AI and graph analytics. If there is a hidden connection or a fraudulent transaction, we sniff it out.<br><br>Core Capabilities:<br><br>🌐 Website Analysis: Automated threat intelligence, stealth page scanning, and backward connection-exposure tracing to instantly evaluate domain legitimacy.<br><br>🔗 Wallet Analysis: Real-time blockchain indexing, deep transactional graph analytics, and money-flow tracking to identify fraudulent crypto activities.
 
 
