@@ -29,6 +29,9 @@ behind every answer. Everything a person needs to stay safe is free and needs no
 USDC freeze and release since 2017 as a free dataset that updates daily (CC BY 4.0), a small tool that asks the token
 contracts whether an address is frozen, and research notes on reading risk signals.
 
+**[kitprint](https://github.com/trustsniffer/kitprint)**: structural fingerprints for phishing-kit scripts. Two copies of
+a kit that differ in names, addresses and padding get the same fingerprint. One file, no dependencies, MIT.
+
 ## For developers
 
 - [API](https://trustsniffer.com/developers): run website checks and wallet checks from your own code with a personal key.
