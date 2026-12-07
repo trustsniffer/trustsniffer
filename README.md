@@ -32,6 +32,9 @@ contracts whether an address is frozen, and research notes on reading risk signa
 **[kitprint](https://github.com/trustsniffer/kitprint)**: structural fingerprints for phishing-kit scripts. Two copies of
 a kit that differ in names, addresses and padding get the same fingerprint. One file, no dependencies, MIT.
 
+**[trustsniffer-extension](https://github.com/trustsniffer/trustsniffer-extension)**: the source of our browser extension,
+published so anyone can read what it does before installing it.
+
 ## For developers
 
 - [API](https://trustsniffer.com/developers): run website checks and wallet checks from your own code with a personal key.
