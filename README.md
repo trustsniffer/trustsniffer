@@ -1,64 +1,48 @@
 <div align="center">
-  <img src="https://trustsniffer.com/logo.png" width="110" alt="TrustSniffer"/>
+  <img src="https://trustsniffer.com/logo.png" width="96" alt="TrustSniffer"/>
 
   # TrustSniffer
 
-  **Enterprise-grade fraud detection for crypto wallets and websites.**
+  **Is this website or wallet safe? Check first.**
 
-  Automated website analysis · deep on-chain AML · money-flow tracing.
-  If there's a hidden connection or a fraudulent transaction — we sniff it out.
-
-  [![Website](https://img.shields.io/badge/trustsniffer.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://trustsniffer.com)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/trustsniffer)
-  [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/trustsniffer)
-  [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@Trustsniffer)
-  [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/TrustSniffer)
-  [![Email](https://img.shields.io/badge/support@trustsniffer.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:support@trustsniffer.com)
+  [trustsniffer.com](https://trustsniffer.com)
 </div>
 
----
+TrustSniffer is an independent service that checks websites and crypto wallets for fraud and shows the evidence
+behind every answer. Everything a person needs to stay safe is free and needs no account.
 
-## What we do
-
-**🌐 Website Analysis** — automated threat intelligence, stealth page capture, and
-backward connection-exposure tracing to evaluate a domain's legitimacy in seconds.
-
-**🔗 Wallet Analysis** — real-time blockchain indexing, deep transactional graph
-analytics, and money-flow tracing to surface sanctioned, frozen, and fraudulent
-crypto activity — with predictive freeze detection.
-
-We help organizations proactively detect cyber threats and trace malicious money
-flows using AI and graph analytics.
-
----
-
-## By the numbers
+## What you can use
 
 | | |
 |---|---|
-| 🧠 Wallets assessed | **1M+** |
-| 🚩 Flagged as risky | **700K+** |
-| 🚫 Sanctioned / issuer-frozen | **15K+** |
-| 💸 Stablecoin value frozen (tracked) | **$2B+** |
-| ⛓️ Chains | **Ethereum · TRON** |
+| [Website checker](https://trustsniffer.com/web-intelligence) | Paste a link and get a trust score from 0 to 100, with the domain, hosting, page and blocklist evidence explained |
+| [USDT freeze checker](https://trustsniffer.com/usdt-freeze-checker) | See whether Tether or Circle has frozen an address, with its freeze history |
+| [Wallet checker](https://trustsniffer.com/on-chain-risk) | Issuer freezes, sanctions lists and reported scam wallets on Ethereum and TRON, and a full report that follows the money |
+| [USDT freeze tracker](https://trustsniffer.com/usdt-freeze-tracker) | Wallets flagged before the issuer froze them, live |
+| [Freeze cases](https://trustsniffer.com/usdt-freeze-tracker/cases) | Frozen wallets that are linked to each other, with the transfers behind each link |
+| [Scam networks](https://trustsniffer.com/scam-networks) | Scam websites built from the same toolkit, grouped and published with their evidence |
+| [Wallet monitoring](https://trustsniffer.com/wallet-monitoring) | Free alerts when an address you watch is frozen |
 
----
+## Open data and code
 
-## Tech
+**[trustsniffer-security-research](https://github.com/trustsniffer/trustsniffer-security-research)**: every USDT and
+USDC freeze and release since 2017 as a free dataset that updates daily (CC BY 4.0), a small tool that asks the token
+contracts whether an address is frozen, and research notes on reading risk signals.
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+## For developers
 
----
+- [API](https://trustsniffer.com/developers): run website checks and wallet checks from your own code with a personal key.
+- [MCP server](https://trustsniffer.com/mcp-server): use TrustSniffer from ChatGPT, Claude, Cursor or any MCP client.
+- [Browser extension](https://trustsniffer.com): check the page you are on.
 
-<div align="center">
-  <a href="https://trustsniffer.com"><strong>🔎 Check any wallet or website — free at trustsniffer.com</strong></a>
-</div>
+## How we work
+
+- Evidence first: a report shows what was found and where, so a reader can disagree with it on the facts.
+- We say what a result does not prove. "Not listed" is never called safe, and a link between two sites never names who runs them.
+- Method and limits are public: [methodology](https://trustsniffer.com/methodology), [coverage](https://trustsniffer.com/coverage), [corrections](https://trustsniffer.com/corrections).
+
+## Contact
+
+support@trustsniffer.com · [X](https://x.com/trustsniffer) · [Telegram](https://t.me/TrustSniffer) · [LinkedIn](https://www.linkedin.com/company/trustsniffer)
+
+Found a security problem on our site? See [security.txt](https://trustsniffer.com/.well-known/security.txt).
